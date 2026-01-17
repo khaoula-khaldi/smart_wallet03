@@ -22,7 +22,7 @@ class IncomesController extends Controller{
                 'amount'=>$_POST['amount'],
                 'category_id'=>$_POST['category_id'],
                 'description'=>$_POST['description']
-            ]
+            ];
 
             $incomesModel->create($data);
             $this->redirect('/incomes');

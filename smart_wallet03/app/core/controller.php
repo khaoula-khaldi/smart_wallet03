@@ -1,7 +1,7 @@
 <?php
-namespace App\core;
 
-class Controller {
+
+class Controller{
     protected function view(string $view, array $data = []) {
         extract($data);
         require_once __DIR__ . '/../views/' . $view . '.php';

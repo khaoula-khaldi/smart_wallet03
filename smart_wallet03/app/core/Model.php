@@ -1,10 +1,10 @@
-<?php 
+<?php
 require_once __DIR__.'/Database.php';
 class Model{
-    private $conn;
+    protected PDO $conn;
 
-    public function __construct($conn){
-        $database= new Database();
-        $database->getConnexion();
+    public function __construct(){
+        $database = new Database();
+        $this->conn = $database->getConnection();
     }
 }

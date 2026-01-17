@@ -13,13 +13,7 @@ en utilisant l’architecture MVC sans framework.
 - PHP 8+
 - PostgreSQL
 - PDO
-- HTML / CSS
-
-## Installation
-1. Cloner le projet
-2. Configurer la base de données dans `config/config.php`
-3. Importer `database/database.sql`
-4. Lancer le projet via `public/`
+- HTML / tailwind
 
 ## Routes principales
 - /login
@@ -31,5 +25,4 @@ en utilisant l’architecture MVC sans framework.
 
 ## Sécurité
 - Requêtes préparées (PDO)
-- Protection XSS basique
 - Sessions PHP

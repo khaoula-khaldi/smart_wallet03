@@ -1,3 +1,4 @@
+-- Active: 1768301616498@@127.0.0.1@5432
 CREATE DATABASE smart_wallet03;
 
 -- Table utilisateurs
@@ -35,4 +36,12 @@ CREATE TABLE expenses (
     date TIMESTAMP DEFAULT NOW()
 );
 
-
+CREATE TABLE khaoula (
+    id SERIAL PRIMARY KEY,
+    user_id INT REFERENCES users(id),
+    category_id INT REFERENCES categories(id),
+    amount DECIMAL(10,2) NOT NULL,
+    description TEXT,
+    date TIMESTAMP DEFAULT NOW()
+);
+drop table khaoula;

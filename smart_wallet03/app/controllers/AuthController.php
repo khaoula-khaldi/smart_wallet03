@@ -9,7 +9,7 @@ class AuthController extends Controller{
             'name'=>$_POST['name']??null,
             'email'=>$_POST['email']??null,
             'password'=>$_POST['password']??null
-            ]
+            ];
     }
 
     public function store(){
